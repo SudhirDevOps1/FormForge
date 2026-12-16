@@ -137,7 +137,7 @@
     "unrs-resolver@1.12.2": true
   },
   "overrides": {
-    "minimatch": "^11.0.8",
+    "minimatch": "^11.0.10",
     "glob": "^14.0.5",
     "@esbuild-kit/core-utils": {
       "esbuild": "^0.25.4"
