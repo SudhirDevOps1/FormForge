@@ -39,12 +39,12 @@
     "@neondatabase/serverless": "^1.2.2",
     "drizzle-orm": "0.45.4",
     "next": "16.4.6",
-    "nodemailer": "^10.6.7",
+    "nodemailer": "^10.6.11",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20261216.1",
+    "@cloudflare/workers-types": "^5.20261223.1",
     "@commitlint/cli": "^19.0.0",
     "@commitlint/config-conventional": "^19.0.0",
     "@eslint/eslintrc": "^3.0.0",
